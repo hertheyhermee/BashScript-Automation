@@ -1,4 +1,4 @@
-#/usr/bin/env bash
+#!/usr/bin/env bash
 
 # Exit if a command fails or an undefined variable is used 
 set -e
