@@ -19,7 +19,7 @@ trap 'echo "Script terminated."; exit 143' TERM
 read -r -p "Enter a directory name: " DIRECTORY_NAME
 
 # Reject empty input
-if [ -z $DIRECTORY_NAME ]; then
+if [ -z "$DIRECTORY_NAME" ]; then
 	echo "Directory name cannot be empty."
 	exit 1
 fi
