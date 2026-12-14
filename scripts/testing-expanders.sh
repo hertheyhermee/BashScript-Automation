@@ -3,3 +3,4 @@
 NAME="Azeez"
 
 echo "${NAME}"
+echo "${NAME:-Guest}"
